@@ -233,7 +233,7 @@ public class Main {
             try (PreparedStatement preparedStatement = connection.prepareStatement(query)) {
                 ResultSet resultSet = preparedStatement.executeQuery();
 
-                return !resultSet.next();
+                return resultSet.next();
             }
         } catch (SQLException e) {
             //e.printStackTrace();
